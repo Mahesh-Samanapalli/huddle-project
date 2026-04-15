@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  background-image: url("./images/bg-mobile.svg");
+  background-size: 100% auto;
+  background-position: top;
+  background-repeat: no-repeat;
+  background-color: hsl(257, 40%, 49%);
+  min-height: 100vh;
+  padding: 32px;
+}
+.logo {
+  display: block;
+  height: auto;
+  width: 100%;
+  max-width: 165px;
+}
+.hero-image {
+  display: block;
+  height: auto;
+  width: 100%;
+  margin-top: 36px;
+}
+.hero-image img {
+  display: block;
+  height: auto;
+  width: 100%;
+  object-fit: cover;
+  max-width: 385px;
+}
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 24px;
+  max-width: 400px;
+  width: 100%;
+}
+.hero-content h1 {
+  color: white;
+  font-size: 24px;
+  font-weight: 500;
+  margin-right: 20px;
+  max-width: 288px;
+  text-align: center;
+}
+.hero-content p {
+  color: hsl(0, 0%, 100%);
+  font-size: 16px;
+  font-weight: 400;
+  margin-top: 16px;
+  text-align: center;
+}
+.get-started-btn {
+  color: hsl(257, 40%, 49%);
+  background-color: white;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 60px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 24px;
+}
+.footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 48px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 16px;
+}
+
+.social-icon {
+  width: 36px;
+  height: 36px;
+  border: 1px solid white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: white;
+  text-decoration: none;
+}
+
+.social-icon i {
+  font-size: 16px;
+  cursor: pointer;
+}
